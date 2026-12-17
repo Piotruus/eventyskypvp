@@ -1,0 +1,15 @@
+name: FIRESTAR-EVENTY
+version: 1.0.0
+main: pl.firestar.eventy.EventyPlugin
+api-version: '1.21'
+author: FIRESTAR
+softdepend: [PlaceholderAPI]
+commands:
+  eventy:
+    description: Harmonogram eventow serwerowych
+    usage: /eventy
+permissions:
+  eventy.use:
+    default: true
+  eventy.admin:
+    default: op

@@ -1,0 +1,44 @@
+# FIRESTAR-EVENTY
+# UWAGA: godziny w "schedule" ZAWSZE w cudzyslowie ("12:00"), inaczej YAML zrobi z nich liczbe.
+
+timezone: "Europe/Warsaw"
+
+# Wiadomosci (MiniMessage). <event> = nazwa eventu z gradientem.
+messages:
+  title: "<event>"
+  subtitle: "<gray>ᴡʟᴀsɴɪᴇ ᴡʏsᴛᴀʀᴛᴏᴡᴀʟ!"
+  chat: "<dark_gray>▪ <gray>ᴇᴠᴇɴᴛ <event> <gray>ᴡʟᴀsɴɪᴇ ᴡʏsᴛᴀʀᴛᴏᴡᴀʟ!"
+
+# Definicje eventow. gradient: [kolor poczatkowy, kolor koncowy]
+# commands: komendy odpalane z konsoli w momencie startu eventu (np. "crate giveall ...")
+events:
+  piniata:
+    name: "Piniata"
+    gradient: ["#a8e6ff", "#ffffff"]
+    commands: []
+  keyall:
+    name: "Keyall"
+    gradient: ["#2bff6a", "#b8ffd0"]
+    commands: []          # <- wpisz tu komende keyall, np. "keyall give <klucz> 1"
+  wykopaliska:
+    name: "Wykopaliska"
+    gradient: ["#ffe600", "#fff7a8"]
+    commands: []
+  losowe_zadanie:
+    name: "Losowe zadanie"
+    gradient: ["#00b7ff", "#7df9ff"]
+    commands: []
+  polowanie_na_kruki:     # zdefiniowany, ale NIE wpisany do harmonogramu
+    name: "Polowanie na kruki"
+    gradient: ["#8a8a8a", "#d0d0d0"]
+    commands: []
+
+# Harmonogram: godzina -> id eventu
+schedule:
+  "12:00": piniata
+  "13:00": losowe_zadanie
+  "14:00": keyall
+  "16:00": wykopaliska
+  "18:00": losowe_zadanie
+  "20:00": piniata
+  "22:00": keyall
